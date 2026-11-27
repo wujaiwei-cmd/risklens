@@ -1,0 +1,19 @@
+# Runtime
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Local database and generated exports
+data/
+!data/.gitkeep
+
+# Frontend tooling
+frontend/node_modules/
+frontend/.vite/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log

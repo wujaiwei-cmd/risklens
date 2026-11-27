@@ -1,0 +1,3 @@
+﻿风险标题,英文标题,风险描述,英文描述,分类,负责人,状态,可能性,影响程度,处理建议,英文处理建议,截止日期,标签
+客户培训材料交付延迟,Customer training materials delayed,首批客户培训材料完成度约 60%，可能降低上线首周的采纳率。,"Customer training materials are about 60% complete, which may reduce first-week adoption.",范围,宋佳,开放,3,3,按角色拆分培训清单，业务负责人每周确认一次材料完成度。,Split the training checklist by role and have the business owner review completeness weekly.,2026-12-18,"培训,上线"
+监控告警规则覆盖不足,Insufficient monitoring alert coverage,核心支付链路的告警规则仅覆盖 55%，上线后存在故障发现延迟风险。,"Only 55% of critical payment alerts are configured, raising the risk of delayed incident detection after launch.",技术,周启,处理中,3,4,在预生产环境补齐链路级告警，完成一次故障演练并保留值班交接记录。,"Complete path-level alerts in pre-production, run an incident drill and retain the on-call handover record.",2026-12-10,"监控,运行"
